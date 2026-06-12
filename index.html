@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BPT Notes Hub 🩺 - Welcome Partner</title>
+    
+    <meta name="google-site-verification" content="97pmjgL9Ma0pAyKlJCFN03CctIwIMZGLg_vf2LFvxlY" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ... Baaki aapka purana CSS code ... */
+        /* --- DESIGN VARIABLES --- */
+        :root {
+            --primary-color: #31b978;   /* EduLe Mint Green */
+            --bg-color: #f0fcf7;        /* Light Soft Tinge */
+            --text-dark: #2c3e50;       /* Dark text */
+            --text-muted: #718096;      /* Muted grey */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #4a4a4a;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- NAVBAR --- */
+        .navbar {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px 0;
+            box-shadow: 0 4px 12px rgba(49, 185, 120, 0.15);
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: white;
+            text-decoration: none;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            background-color: var(--bg-color);
+            padding: 80px 0;
+            text-align: center;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 700px;
+            margin: 0 auto 35px auto;
+        }
+
+        /* Chamakta Hua Explore Button जो index.html पर ले जाएगा */
+        .cta-btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            padding: 16px 32px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border-radius: 30px;
+            box-shadow: 0 8px 20px rgba(49, 185, 120, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(49, 185, 120, 0.4);
+        }
+
+        /* --- FEATURES SECTION --- */
+        .features {
+            padding: 80px 0;
+        }
+
+        .features-title {
+            text-align: center;
+            font-size: 2rem;
+            color: var(--text-dark);
+            margin-bottom: 50px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            border: 1px solid #eef7f4;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        .feature-card h3 {
+            color: var(--text-dark);
+            margin-bottom: 12px;
+            font-size: 1.3rem;
+        }
+
+        .feature-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* --- FOOTER --- */
+        .footer {
+            background-color: var(--text-dark);
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="nav-logo">BPT Notes Hub 🩺</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Crack Your BPT Semesters With Hand-Crafted Notes 📚</h1>
+            <p>Physiotherapy ki padhai ab hui simplified. Get free access to topic-wise handwritten notes, neat anatomy diagrams, and clear exam roadmaps for all 8 semesters.</p>
+            <a href="notes.html" class="cta-btn">Explore 8 Semesters Roadmap 🚀</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="features-title">Humare Notes Kyu Hain Khass? ✨</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <span class="feature-icon">🛡️</span>
+                    <h3>Secure Viewer</h3>
+                    <p>Hamara custom PDF player bina wajah ke downloads ko rokta hai, taaki premium content safe rahe aur aap tension-free padh sakein.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">📖</span>
+                    <h3>8 Semesters Roadmap</h3>
+                    <p>Anatomy, Physiology se lekar Biomechanics aur Advanced Orthopaedics tak—saare saal ka content ek hi jagah structured hai.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">✍️</span>
+                    <h3>Easy Diagrams & Language</h3>
+                    <p>BPT students ke dwara banaye gaye simplified self-explanatory diagrams jo exam mein score badhane mein madad karenge.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 BPT Notes Hub. Made with ❤️ for Future Physiotherapists.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

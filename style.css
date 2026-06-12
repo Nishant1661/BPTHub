@@ -1,0 +1,264 @@
+/* ==========================================================================
+   ⚙️ WEBSITE CONTROL PANEL (Global Variables)
+   ========================================================================== */
+:root {
+    --primary-color: #31b978;   /* EduLe Mint Green */
+    --bg-color: #f0fcf7;        /* Light Soft Background Tinge */
+    --text-dark: #2c3e50;       /* Heading Color */
+    --text-muted: #718096;      /* Subtitle Grey Color */
+    --card-radius: 16px;        /* Corner roundness for cards */
+    --button-radius: 10px;      /* Corner roundness for buttons */
+}
+
+/* ==========================================================================
+   🧹 GLOBAL RESETS & STYLES
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: #4a4a4a;
+    line-height: 1.6;
+    padding-bottom: 50px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ==========================================================================
+   🧭 NAVBAR STYLES
+   ========================================================================== */
+.navbar {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 4px 12px rgba(49, 185, 120, 0.15);
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    opacity: 0.9;
+}
+
+/* ==========================================================================
+   🏗️ MAIN DESKTOP LAYOUT
+   ========================================================================== */
+.main-layout {
+    display: flex;
+    flex-direction: row;
+    margin-top: 40px;
+    gap: 30px;
+}
+
+/* ==========================================================================
+   📁 SIDEBAR (Semester Buttons)
+   ========================================================================== */
+.sidebar {
+    width: 260px;
+    background: white;
+    padding: 25px 20px;
+    border-radius: var(--card-radius);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.04);
+    height: fit-content;
+}
+
+.sidebar h3 {
+    color: var(--text-dark);
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border-bottom: 2px solid var(--bg-color);
+    padding-bottom: 10px;
+}
+
+.sem-btn {
+    display: block;
+    width: 100%;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    color: #4a5568;
+    border-radius: var(--button-radius);
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.sem-btn.active, .sem-btn:hover {
+    background: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+    box-shadow: 0 4px 12px rgba(49, 185, 120, 0.25);
+}
+
+/* ==========================================================================
+   📝 CONTENT AREA & NOTES GRID
+   ========================================================================== */
+.content-area {
+    flex: 1;
+}
+
+.content-area h2 {
+    margin-bottom: 25px;
+    color: var(--text-dark);
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.notes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* ==========================================================================
+   🃏 NOTE CARDS DESIGN
+   ========================================================================== */
+.note-card {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: var(--card-radius);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    border: 1px solid #eef7f4;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.3s ease;
+}
+
+.note-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 35px rgba(49, 185, 120, 0.1);
+}
+
+.note-card h4 {
+    font-size: 1.2rem;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.note-card p {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+.view-btn {
+    display: block;
+    background-color: #e6f7f0;
+    color: var(--primary-color);
+    text-decoration: none;
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.view-btn:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* ==========================================================================
+   📱 MOBILE RESPONSIVENESS (Auto-Adjustable Layout)
+   ========================================================================== */
+@media (max-width: 768px) {
+    
+    .nav-content {
+        flex-direction: column-reverse; /* Logo upar aur links neeche */
+        gap: 15px;
+        text-align: center;
+    }
+
+    .nav-links {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        margin-right: 0;
+    }
+
+    .main-layout {
+        flex-direction: column; /* Row se Column ho jayega grid */
+        margin-top: 20px;
+        gap: 20px;
+    }
+
+    .sidebar {
+        width: 100%; /* Mobile par fully wide ho jayega */
+        padding: 15px;
+    }
+
+    .sidebar h3 {
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .sem-btn {
+        padding: 12px 14px;
+        margin-bottom: 8px;
+        font-size: 15px;
+    }
+
+    .notes-grid {
+        grid-template-columns: 1fr; /* Ek horizontal line mein ek hi card dikhega */
+        gap: 15px;
+    }
+
+    .content-area h2 {
+        font-size: 1.3rem;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+}
+/* ==========================================================================
+   🌀 PREMIUM MODAL LOADER EFFECTS
+   ========================================================================== */
+.spinner {
+    width: 60px;
+    height: 60px;
+    border: 5px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    border-top-color: #31b978; /* EduLe Mint Green color */
+    animation: spin 1s cubic-bezier(0.55, 0.055, 0.675, 0.19) infinite;
+    box-shadow: 0 0 15px rgba(49, 185, 120, 0.5);
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

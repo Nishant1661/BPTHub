@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BPT Notes Hub 🩺 - Semester Partner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="#courses">All Course</a>
+                <a href="#pages">Pages</a>
+                <a href="#blog">Blog</a>
+            </div>
+            <a href="index.html" class="nav-logo">BPT Notes Hub 🩺</a>
+        </div>
+    </header>
+
+    <div class="container main-layout">
+        
+        <aside class="sidebar">
+            <h3>Semesters</h3>
+            <button class="sem-btn active" onclick="changeSemester(1)">Semester 1</button>
+            <button class="sem-btn" onclick="changeSemester(2)">Semester 2</button>
+            <button class="sem-btn" onclick="changeSemester(3)">Semester 3</button>
+            <button class="sem-btn" onclick="changeSemester(4)">Semester 4</button>
+            <button class="sem-btn" onclick="changeSemester(5)">Semester 5</button>
+            <button class="sem-btn" onclick="changeSemester(6)">Semester 6</button>
+            <button class="sem-btn" onclick="changeSemester(7)">Semester 7</button>
+            <button class="sem-btn" onclick="changeSemester(8)">Semester 8</button>
+        </aside>
+
+        <main class="content-area">
+            <h2 id="current-semester-title">Semester 1 Subjects</h2>
+            
+            <div id="notes-grid" class="notes-grid">
+                </div>
+        </main>
+
+    </div>
+
+    <div id="pdfModal" style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(0,0,0,0.9); z-index: 99999; flex-direction: column; -webkit-touch-callout: none; -webkit-user-select: none; user-select: none;">
+        
+        <div style="padding: 12px 20px; text-align: right; background: #2c3e50; width: 100%; flex-shrink: 0;">
+            <button onclick="closePDF()" style="background: #e74c3c; color: white; border: none; padding: 10px 20px; border-radius: 6px; font-weight: bold; cursor: pointer; font-size: 14px; box-shadow: 0 4px 10px rgba(0,0,0,0.3);">Close ❌</button>
+        </div>
+        
+        <div style="position: relative; width: 100%; flex: 1; overflow: hidden; background: #1a1a1a;">
+            
+            <div id="modalLoader" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.75); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); display: flex; flex-direction: column; justify-content: center; align-items: center; z-index: 100000;">
+                <div class="spinner"></div>
+                <p style="margin-top: 20px; color: #ffffff; font-weight: 600; font-size: 1.1rem; text-shadow: 0 2px 4px rgba(0,0,0,0.8); letter-spacing: 1px;">Loading Secure PDF...</p>
+            </div>
+            
+            <iframe id="modalIframe" src="" width="100%" height="100%" style="border: none; display: block;" sandbox="allow-scripts allow-same-origin allow-forms"></iframe>
+            
+            <div style="position: absolute; top: 0; right: 0; width: 85px; height: 75px; background: transparent; z-index: 99999;"></div>
+            
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
